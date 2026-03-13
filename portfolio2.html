@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PORTFOLIO</title>
+<style>
+/* RESET AND BASE STYLES */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+body{
+  background: #e0f7fa;
+  color: #333;
+  line-height:1.6;
+}
+
+/* HEADER */
+h1{
+  text-align:center;
+  padding:50px 20px;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  color:white;
+  font-size:3rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* NAVBAR */
+nav{
+  background: #0072ff;
+  padding:15px 0;
+  text-align:center;
+  position: sticky;
+  top:0;
+  z-index:1000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:0 20px;
+  font-size:18px;
+  font-weight:600;
+  padding:8px 12px;
+  border-radius:5px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover{
+  background: #00c6ff;
+  color:white;
+  transform: scale(1.1);
+}
+
+/* SECTIONS */
+section{
+  background:white;
+  margin:40px auto;
+  padding:40px;
+  max-width:900px;
+  border-radius:15px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover{
+  transform: translateY(-5px);
+  box-shadow:0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* SECTION HEADERS */
+#about h2{
+  color:#0072ff;
+  border-bottom: 3px solid #00c6ff;
+  display:inline-block;
+  padding-bottom:5px;
+}
+
+#skills h2{
+  color:#ff5722;
+  border-bottom: 3px solid #ff9800;
+  display:inline-block;
+  padding-bottom:5px;
+}
+
+#projects h2{
+  color:#4caf50;
+  border-bottom: 3px solid #8bc34a;
+  display:inline-block;
+  padding-bottom:5px;
+}
+
+#contact h2{
+  color:#9c27b0;
+  border-bottom: 3px solid #e040fb;
+  display:inline-block;
+  padding-bottom:5px;
+}
+
+/* SUBHEADERS */
+h3{
+  margin-top:20px;
+  color:#555;
+  font-size:1.2rem;
+}
+
+/* PARAGRAPHS */
+section p{
+  margin:15px 0;
+  font-size:1.05rem;
+  line-height:1.8;
+}
+
+/* LIST STYLING */
+ol, ul{
+  margin-left:25px;
+  margin-top:10px;
+}
+
+li{
+  margin:10px 0;
+  font-weight:500;
+  font-size:1.05rem;
+}
+
+/* CONTACT LINK STYLING */
+u{
+  color:#0072ff;
+  cursor:pointer;
+}
+
+u:hover{
+  color:#00c6ff;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  nav a{
+    display:block;
+    margin:10px 0;
+  }
+  section{
+    padding:30px 20px;
+  }
+  h1{
+    font-size:2.2rem;
+    padding:30px 10px;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>ASHIK V PAULSON</h1>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<p>
+I am a passionate Full Stack Developer who enjoys building complete web applications from front-end to back-end. I love creating responsive, user-friendly interfaces and developing powerful server-side logic that makes applications work efficiently.
+</p>
+
+<br>
+
+<p>
+I work with technologies like HTML, CSS, JavaScript, and modern frameworks to build interactive front-end experiences. On the back-end, I focus on building scalable systems, APIs, and databases that support dynamic web applications.
+</p>
+
+<br>
+
+<p>
+I enjoy solving real-world problems through code and continuously learning new tools and technologies to improve my development skills. My goal is to build reliable, efficient, and visually appealing web applications that deliver great user experiences.
+</p>
+</section>
+
+<section id="skills">
+<h2>Skills that I have</h2>
+<ol>
+<li>Front End Development</li>
+<li>Back End Development</li>
+<li>Full Stack Development</li>
+</ol>
+</section>
+
+<section id="projects">
+<h2>Projects I have completed</h2>
+<ul>
+<li>Online Auditorium System</li>
+<li>Online Turf Booking</li>
+<li>Appointment Booking System</li>
+</ul>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+
+<h3>Email</h3>
+<u>ashikpaulson@gmail.com</u>
+
+<h3>Phone Number</h3>
+<u>9072425369</u>
+
+</section>
+
+</body>
+</html>
